@@ -1,11 +1,21 @@
+# Nick OS
 
-  # Charley 思维操作系统整理
+Nick OS is my personal operating system for project management, PMO governance, decision making, and executive communication.
 
-  This is a code bundle for Charley 思维操作系统整理. The original project is available at https://www.figma.com/design/WdLW3HanTwicpoA0HDZUfE/Charley-%E6%80%9D%E7%BB%B4%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%95%B4%E7%90%86.
+The core idea is simple:
 
-  ## Running the code
+> Do not add process for the sake of process. Build operating models that connect people, process, tools, data, visibility, and decisions.
 
-  Run `npm i` to install the dependencies.
+## Structure
 
-  Run `npm run dev` to start the development server.
-  
+- `01-Decision-System/` - decision frameworks, independent thinking, and principles
+- `02-Project-Management/` - PMO operating model, gateway governance, resource planning, project governance, and risk management
+- `03-Communication/` - executive reporting, meeting frameworks, weekly status, email templates, and stakeholder communication
+- `04-Playbooks/` - reusable project execution playbooks
+- `05-Principles/` - Charley principles, PMO principles, and lessons learned
+- `assets/` - diagrams and images
+
+## Current Focus
+
+- [Charley PMO Operating Model](02-Project-Management/Charley%20PMO%20Operating%20Model.md)
+- [Resource Planning](02-Project-Management/Resource%20Planning.md)
