@@ -443,6 +443,64 @@ export default function App() {
         </div>
       </header>
 
+      <section className="border-b border-border bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+          <div className="max-w-3xl">
+            <div className="text-xs font-mono text-[#0B5145] uppercase tracking-widest mb-3">
+              Charley AI Management View
+            </div>
+            <h1
+              className="text-3xl sm:text-4xl font-bold leading-tight text-gray-900"
+              style={{ fontFamily: "'Noto Serif SC', serif" }}
+            >
+              AI 的价值是帮助 PM 看见 insight、支持决策、提升效率
+            </h1>
+            <p className="mt-4 text-sm sm:text-base leading-relaxed text-gray-500">
+              Charley 今天提到，对 AI 的期待不是简单生成内容，而是把分散的信息变成可判断的管理视图，让 PM 更快看见真实状态、做出取舍，并减少重复整理和沟通成本。
+            </p>
+          </div>
+
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="rounded-lg border border-gray-200 bg-gray-50/70 p-5">
+              <div className="text-xs font-bold text-gray-400 uppercase font-mono">Insight</div>
+              <p className="mt-3 text-sm leading-relaxed text-gray-700">
+                用 AI 从项目事实、角色、风险、依赖和进度信号里提炼真正重要的管理 insight。
+              </p>
+            </div>
+            <div className="rounded-lg border border-gray-200 bg-gray-50/70 p-5">
+              <div className="text-xs font-bold text-gray-400 uppercase font-mono">Decision</div>
+              <p className="mt-3 text-sm leading-relaxed text-gray-700">
+                用 AI 帮助 PM 明确选项、影响、owner、timing 和下一步，而不是停留在信息汇总。
+              </p>
+            </div>
+            <div className="rounded-lg border border-gray-200 bg-gray-50/70 p-5">
+              <div className="text-xs font-bold text-gray-400 uppercase font-mono">Efficiency</div>
+              <p className="mt-3 text-sm leading-relaxed text-gray-700">
+                用 AI 提升整理、对齐、追踪和复盘效率，把 PM 的时间释放给判断和推动。
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-6 grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-4">
+            <div className="rounded-lg border border-gray-200 bg-[#0B5145] p-5 text-white">
+              <div className="text-xs font-bold uppercase font-mono text-white/60">Operating Thought</div>
+              <p className="mt-3 text-xl font-semibold leading-relaxed">
+                项目管理里，有时候可以让子弹飞一会儿。
+              </p>
+              <p className="mt-3 text-sm leading-relaxed text-white/70">
+                不是放任问题，而是在事实还没有完全成型时，先保持可见性、节奏和 owner，再基于趋势做判断。
+              </p>
+            </div>
+            <div className="rounded-lg border border-gray-200 bg-white p-5">
+              <div className="text-xs font-bold text-gray-400 uppercase font-mono">Gateway Governance</div>
+              <p className="mt-3 text-sm leading-relaxed text-gray-700">
+                5 个 gateway 是 PMO operating model 的抓手。每个 gateway 都应该清楚：哪些角色参与、哪些关键任务必须完成、哪些信息需要更新、哪些系统会被影响、下一步由谁推动。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ORIGINAL CORE OS PRINCIPLES */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="flex gap-8 relative">
