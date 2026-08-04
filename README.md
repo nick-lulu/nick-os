@@ -19,3 +19,23 @@ The core idea is simple:
 
 - [Charley PMO Operating Model](02-Project-Management/Charley%20PMO%20Operating%20Model.md)
 - [Resource Planning](02-Project-Management/Resource%20Planning.md)
+
+## Local Development
+
+This repo uses npm because GitHub Pages deployment runs `npm ci`.
+
+```bash
+npm ci
+npm run dev
+npm run build
+```
+
+Public page:
+
+https://nick-lulu.github.io/nick-os
+
+## AI Agent Setup
+
+- Codex and other agent tools should read `AGENTS.md`.
+- Antigravity workspace rules live in `.agents/rules/nick-os-workspace.md`.
+- Keep the Nick OS page focused on Charley PMO thinking, AI management view, 10 Principles, and the 8-step framework.
