@@ -439,7 +439,7 @@ export default function App() {
             </div>
           </div>
           
-          <span className="text-xs font-mono text-gray-400">10 Principles</span>
+          <span className="text-xs font-mono text-gray-400">AI View + 10 Principles</span>
         </div>
       </header>
 
