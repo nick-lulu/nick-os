@@ -168,6 +168,64 @@ Continuous Improvement
 
 > PM 管理的是项目；PMO 管理的是项目如何被管理。
 
+## 11. Charley 关于 AI 和项目管理的最新提醒
+
+Charley 今天提到，他对 AI 的使用和期望，不是把 AI 当作简单的内容生成工具，而是让 AI 帮助 PM 和 PMO 做三件事：
+
+- 看到 insight：从项目、资源、timesheet、forecast 和风险数据里看出真实状态。
+- 支持决策：把零散信息整理成可判断、可取舍、可行动的管理视图。
+- 提高 efficiency：减少人工整理和重复沟通，把 PM 的时间释放到判断、推动和对齐上。
+
+项目管理中，有时候可以“让子弹飞一会儿”。这不是放任问题，而是在事实还没有完全成型时，先保持数据可见、角色清楚、节奏稳定，然后基于趋势做判断。
+
+Resource Planning 这件事带来的启发是：
+
+> Timesheet 不只是填报工具，也可以成为项目管理工具。
+
+当 timesheet 被放进治理机制里，它可以帮助 PM 看清：
+
+- 哪些项目真实发生了 effort
+- 哪些 resource 被实际使用
+- 哪些 planned effort 没有覆盖真实投入
+- 哪些 Q3 forecast 其实已经在 Q2 有实际投入迹象
+- 哪些资源风险应该提前预警
+
+## 12. 用五个 Gateway 作为治理抓手
+
+Charley 提醒，项目管理不能只看单点任务，而要把五个 gateway 当作抓手。每个 gateway 都应该清楚回答：
+
+- 哪些角色会参与？
+- 每个角色负责哪些关键任务？
+- 哪些信息必须更新？
+- 哪些系统会被影响？
+- 下一步是什么？
+
+| Gateway | Focus | Typical Roles | Key Tasks |
+|---|---|---|---|
+| GW1 | Business need and initial scope | Business owner, PM, Solution, Product | Confirm demand, scope boundary, owner, first timeline, and planning data |
+| GW2 | Solution and delivery planning | PM, Tech lead, QA, Vendor, Business | Validate solution, resource need, delivery plan, dependency, and capacity risk |
+| GW3 | Build and execution control | PM, Dev, QA, Vendor, Support | Track progress, timesheet actuals, issue ownership, risk, and delivery confidence |
+| GW4 | Testing and readiness | QA, PM, Business, Support, Release owner | Validate testing coverage, defect trend, release readiness, and support handover |
+| GW5 | Launch, handover, and close-out | PM, Support owner, Business, Operation | Confirm go-live, ownership transfer, lessons learned, and operational visibility |
+
+新的管理公式：
+
+```text
+AI Insight
+        +
+Timesheet Visibility
+        +
+Gateway Governance
+        ↓
+Resource Planning
+        ↓
+Forecast
+        ↓
+Early Warning
+        ↓
+Decision
+```
+
 ## 我的长期检查清单
 
 每当遇到新的流程需求时，先问自己：

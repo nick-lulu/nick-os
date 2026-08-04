@@ -99,3 +99,20 @@ The first version of the analysis establishes visibility and validation:
 - Q3 forecast shows planned future demand.
 - Manually confirmed Q3 items are included in planned MD because they represent known work not fully visible in the current timesheet planning data.
 - The next step is to convert this into an early warning dashboard for resource shortage, over-allocation, and forecast coverage gaps.
+
+## Charley Follow-up Insight
+
+Charley 的最新方向可以总结为：
+
+> AI is expected to help PMs see insight, support decisions, and improve efficiency.
+
+对于 resource planning，timesheet 应该被当作项目管理工具，而不只是工时填报工具。它连接了 actual effort、resource usage、forecast coverage 和 early warning。
+
+管理含义：
+
+- Timesheet 可以证明哪些项目已经真实发生 effort。
+- Q3 forecast 不能只看系统里已有的计划，也要纳入已经确认但尚未完全进入 timesheet planning 的需求。
+- 五个 gateway 应该成为资源治理的抓手，每个 gateway 明确参与角色、关键任务、数据更新和风险信号。
+- 当事实还在形成时，可以先“让子弹飞一会儿”，但必须保持数据可见，避免靠感觉判断。
+
+Resource planning 的下一步不是增加新流程，而是把 AI、timesheet 和 gateway governance 连接起来，形成持续运行的 early warning 机制。
