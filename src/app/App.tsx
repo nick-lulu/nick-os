@@ -231,23 +231,22 @@ function PrincipleCard({ p, active }: { p: (typeof principles)[0]; active: boole
   return (
     <div
       id={`principle-${p.id}`}
-      className={`rounded-xl border transition-all duration-300 p-6 ${
-        active ? "border-black/12 bg-card shadow-sm" : "border-black/6 bg-card/70"
+      className={`rounded-lg border transition-all duration-300 p-6 ${
+        active ? "border-gray-300 bg-white shadow-sm" : "border-gray-100 bg-white"
       }`}
     >
-      <div className="flex items-start gap-4">
-        <div
-          className="flex-shrink-0 w-10 h-10 rounded-lg flex items-center justify-center text-sm font-mono font-medium"
-          style={{ backgroundColor: p.color + "22", color: p.color }}
-        >
+      <div className="flex items-start gap-5">
+        {/* Number */}
+        <div className="flex-shrink-0 w-8 h-8 rounded flex items-center justify-center text-xs font-mono font-semibold bg-gray-100 text-gray-400">
           {String(p.id).padStart(2, "0")}
         </div>
+
         <div className="flex-1 min-w-0">
           <div className="flex items-baseline gap-3 flex-wrap">
-            <h2 className="text-lg font-bold leading-snug" style={{ fontFamily: "'Noto Serif SC', serif" }}>
+            <h2 className="text-base font-semibold leading-snug text-gray-900" style={{ fontFamily: "'Noto Serif SC', serif" }}>
               {p.title}
             </h2>
-            <span className="text-xs font-mono px-2 py-0.5 rounded" style={{ backgroundColor: p.color + "18", color: p.color }}>
+            <span className="text-[11px] font-mono px-1.5 py-0.5 rounded bg-gray-100 text-gray-400">
               {p.subtitle}
             </span>
           </div>
@@ -255,20 +254,20 @@ function PrincipleCard({ p, active }: { p: (typeof principles)[0]; active: boole
           <div className="mt-4 space-y-4">
             {p.wrong && p.right && (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div className="rounded-lg p-3 bg-red-500/5 border border-red-500/15">
-                  <div className="text-xs font-mono text-red-400 mb-2 uppercase tracking-wider">错误方式</div>
+                <div className="rounded p-3 bg-gray-50 border border-gray-100">
+                  <div className="text-[10px] font-mono text-gray-400 mb-2 uppercase tracking-wider">错误方式</div>
                   {p.wrong.map((w, i) => (
-                    <div key={i} className="flex items-start gap-2 text-sm text-foreground/60 mt-1">
-                      <span className="text-red-400/60 mt-0.5">✕</span>
+                    <div key={i} className="flex items-start gap-2 text-sm text-gray-400 mt-1">
+                      <span className="mt-0.5 text-gray-300">✕</span>
                       <span>{w}</span>
                     </div>
                   ))}
                 </div>
-                <div className="rounded-lg p-3 bg-green-500/5 border border-green-500/15">
-                  <div className="text-xs font-mono text-green-400 mb-2 uppercase tracking-wider">正确方式</div>
+                <div className="rounded p-3 bg-gray-50 border border-gray-100">
+                  <div className="text-[10px] font-mono text-gray-500 mb-2 uppercase tracking-wider">正确方式</div>
                   {p.right.map((r, i) => (
-                    <div key={i} className="flex items-start gap-2 text-sm text-foreground/70 mt-1">
-                      <span className="text-green-400/60 mt-0.5">✓</span>
+                    <div key={i} className="flex items-start gap-2 text-sm text-gray-600 mt-1">
+                      <span className="mt-0.5 text-gray-400">✓</span>
                       <span>{r}</span>
                     </div>
                   ))}
@@ -278,26 +277,26 @@ function PrincipleCard({ p, active }: { p: (typeof principles)[0]; active: boole
 
             {p.example?.type === "flow" && (
               <div>
-                <div className="text-xs font-mono text-muted-foreground mb-1 uppercase tracking-wider">示例</div>
+                <div className="text-[10px] font-mono text-gray-400 mb-1 uppercase tracking-wider">示例</div>
                 <StatusFlow items={p.example.items} />
               </div>
             )}
 
             {"responsibilities" in p && p.responsibilities && (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div className="rounded-lg p-3 bg-green-500/5 border border-green-500/15">
-                  <div className="text-xs font-mono text-green-400 mb-2 uppercase tracking-wider">负责</div>
+                <div className="rounded p-3 bg-gray-50 border border-gray-100">
+                  <div className="text-[10px] font-mono text-gray-500 mb-2 uppercase tracking-wider">负责</div>
                   {p.responsibilities.owns.map((r, i) => (
-                    <div key={i} className="text-sm text-foreground/70 mt-1 flex items-center gap-2">
-                      <span style={{ color: p.color }}>·</span> {r}
+                    <div key={i} className="text-sm text-gray-600 mt-1 flex items-center gap-2">
+                      <span className="text-gray-400">·</span> {r}
                     </div>
                   ))}
                 </div>
-                <div className="rounded-lg p-3 bg-red-500/5 border border-red-500/15">
-                  <div className="text-xs font-mono text-red-400 mb-2 uppercase tracking-wider">不负责</div>
+                <div className="rounded p-3 bg-gray-50 border border-gray-100">
+                  <div className="text-[10px] font-mono text-gray-400 mb-2 uppercase tracking-wider">不负责</div>
                   {p.responsibilities.notOwns.map((r, i) => (
-                    <div key={i} className="text-sm text-foreground/60 mt-1 flex items-center gap-2">
-                      <span className="text-red-400/50">·</span> {r}
+                    <div key={i} className="text-sm text-gray-400 mt-1 flex items-center gap-2">
+                      <span className="text-gray-300">·</span> {r}
                     </div>
                   ))}
                 </div>
@@ -309,7 +308,7 @@ function PrincipleCard({ p, active }: { p: (typeof principles)[0]; active: boole
             {"raci" in p && p.raci && (
               <div className="flex flex-wrap gap-2 mt-2">
                 {p.raci.map((r, i) => (
-                  <span key={i} className="px-3 py-1 rounded text-xs font-mono border" style={{ borderColor: p.color + "40", color: p.color, backgroundColor: p.color + "10" }}>
+                  <span key={i} className="px-3 py-1 rounded text-xs font-mono border border-gray-200 text-gray-500 bg-gray-50">
                     {r}
                   </span>
                 ))}
@@ -320,15 +319,15 @@ function PrincipleCard({ p, active }: { p: (typeof principles)[0]; active: boole
               <div className="space-y-2">
                 <div className="flex flex-wrap gap-2">
                   {p.tools.map((t, i) => (
-                    <span key={i} className="px-2.5 py-1 rounded text-xs font-mono bg-black/5 border border-black/8 text-foreground/45 line-through">
+                    <span key={i} className="px-2.5 py-1 rounded text-xs font-mono bg-gray-50 border border-gray-200 text-gray-400 line-through">
                       {t}
                     </span>
                   ))}
                 </div>
-                <div className="flex items-center gap-2 text-xs text-muted-foreground font-mono">↓ 真正目的</div>
+                <div className="text-xs text-gray-400 font-mono">↓ 真正目的</div>
                 <div className="flex flex-wrap gap-2">
                   {p.purposes.map((t, i) => (
-                    <span key={i} className="px-2.5 py-1 rounded text-xs font-mono" style={{ backgroundColor: p.color + "15", color: p.color, border: `1px solid ${p.color}30` }}>
+                    <span key={i} className="px-2.5 py-1 rounded text-xs font-mono bg-gray-900 text-white border border-gray-800">
                       {t}
                     </span>
                   ))}
@@ -339,7 +338,7 @@ function PrincipleCard({ p, active }: { p: (typeof principles)[0]; active: boole
             {"artifacts" in p && p.artifacts && (
               <div className="flex flex-wrap gap-2 mt-2">
                 {p.artifacts.map((a, i) => (
-                  <span key={i} className="px-3 py-1 rounded text-xs font-mono border" style={{ borderColor: p.color + "40", color: p.color, backgroundColor: p.color + "10" }}>
+                  <span key={i} className="px-3 py-1 rounded text-xs font-mono border border-gray-200 text-gray-500 bg-gray-50">
                     {a}
                   </span>
                 ))}
@@ -349,7 +348,7 @@ function PrincipleCard({ p, active }: { p: (typeof principles)[0]; active: boole
             {"risks" in p && p.risks && (
               <div className="grid grid-cols-3 gap-2 mt-2">
                 {p.risks.map((r, i) => (
-                  <div key={i} className="rounded-lg p-2 text-center text-xs font-mono" style={{ backgroundColor: p.color + "10", color: p.color, border: `1px solid ${p.color}25` }}>
+                  <div key={i} className="rounded p-2 text-center text-xs font-mono bg-gray-50 border border-gray-100 text-gray-500">
                     {r}
                   </div>
                 ))}
@@ -357,13 +356,13 @@ function PrincipleCard({ p, active }: { p: (typeof principles)[0]; active: boole
             )}
 
             {"questions" in p && p.questions && (
-              <div className="space-y-3 mt-2">
+              <div className="space-y-2 mt-2">
                 {p.questions.map((q, i) => (
-                  <div key={i} className="flex items-start gap-3 p-3 rounded-lg bg-black/3 border border-black/7">
-                    <span className="flex-shrink-0 w-12 text-center font-mono font-bold text-base" style={{ color: p.color }}>
+                  <div key={i} className="flex items-start gap-4 py-2 border-b border-gray-100 last:border-0">
+                    <span className="flex-shrink-0 w-12 font-mono font-bold text-sm text-gray-900">
                       {q.q}
                     </span>
-                    <span className="text-sm text-foreground/70">{q.a}</span>
+                    <span className="text-sm text-gray-500">{q.a}</span>
                   </div>
                 ))}
               </div>
@@ -371,10 +370,9 @@ function PrincipleCard({ p, active }: { p: (typeof principles)[0]; active: boole
           </div>
 
           {p.principle && (
-            <div className="mt-4 pt-4 border-t border-black/8">
-              <p className="text-sm italic text-muted-foreground">
-                <span style={{ color: p.color }}>原则：</span>
-                {p.principle}
+            <div className="mt-4 pt-3 border-t border-gray-100">
+              <p className="text-xs text-gray-400 italic">
+                <span className="text-gray-600 not-italic font-medium">原则：</span>{p.principle}
               </p>
             </div>
           )}
