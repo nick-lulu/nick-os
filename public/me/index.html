@@ -19,12 +19,11 @@ nav a[aria-current],.close{background:#172e56;color:#fbf8ef}
 header{border-bottom:2px solid}
 section{border:0;padding:75px 0;min-height:65vh}
 section h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.04em}
-#takes p,#recs a{display:block;padding:20px 0;border-bottom:1px solid #172e5638;margin:0;font-size:20px}
-#recs small{display:block;font-size:16px;color:#425273}
+#takes p{display:block;padding:20px 0;border-bottom:1px solid #172e5638;margin:0;font-size:20px}
 @media(max-width:1050px){nav{order:5;width:100%;justify-content:center}header{gap:6px}.languages{margin-left:auto}}
-@media(max-width:620px){nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:16px}nav a{padding:10px 2px}.languages button{padding:5px 3px}.languages{gap:2px;font-size:14px}.logo{font-size:22px}section{padding:30px 0 45px}}
+@media(max-width:620px){nav{display:grid;grid-template-columns:repeat(2,1fr);text-align:center;font-size:16px}nav a{padding:10px 2px}.languages button{padding:5px 3px}.languages{gap:2px;font-size:14px}.logo{font-size:22px}section{padding:30px 0 45px}}
 </style>
-<header id="top"><a class="logo" href="#top">Nick Han<span>.</span></a><nav><a href="#socials">socials</a><a href="#takes">takes</a><a href="#projects">projects</a><a href="#writings">writings</a><a href="#journey">journey</a><a href="#recs">recs</a></nav><div class="languages"><button>中文</button><button>EN</button><button>한국어</button></div><a class="close" href="#top" hidden>×</a></header>
+<header id="top"><a class="logo" href="#top">Nick Han<span>.</span></a><nav><a href="#socials">socials</a><a href="#takes">takes</a><a href="#projects">projects</a><a href="#writings">writings</a></nav><div class="languages"><button>中文</button><button>EN</button><button>한국어</button></div><a class="close" href="#top" hidden>×</a></header>
 <main><div><div class="note">Hello, I’m</div><h1>Nick Han</h1><p class="intro"></p><div class="links"><a class="cta" href="#projects"></a><a href="#socials"></a></div></div>
 <svg viewBox="0 0 560 415" aria-hidden="true" fill="none" stroke="#172e56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 <defs><pattern id="h" width="6" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L6 0" stroke-width="1"/></pattern><pattern id="w" width="39" height="10" patternUnits="userSpaceOnUse"><path d="M2 5h21m8 0h4" stroke-width="1.2"/></pattern></defs>
@@ -38,7 +37,6 @@ section h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.04em}
 </svg></main>
 <section id="projects"><h2></h2><div><article><h3>Fieldnotes</h3><p></p><a href="https://nick-lulu.github.io/x-solopreneur-playbook/daily/"></a></article><article><h3></h3><p></p><a href="https://nick-lulu.github.io/x-solopreneur-playbook/"></a></article></div></section>
 <section id="writings"><h2></h2><div><details><summary></summary><p></p></details><details><summary></summary><p></p></details></div></section>
-<section id="journey"><h2></h2><div><h3></h3><p></p></div></section>
 <section id="socials"><h2></h2><div><a href="https://x.com/nickhan1984"><b>↗</b><small>X</small>@nickhan1984</a>
 <a href="https://www.linkedin.com/in/nick-han-91383522/"><b>↗</b><small>LinkedIn</small>Nick Han</a>
 <a href="https://www.xiaohongshu.com/user/profile/5586dbf4c2bdeb0a8c2b7387"><b>↗</b><small>小红书 · Xiaohongshu</small>5586dbf4c2bdeb0a8c2b7387</a>
@@ -46,13 +44,12 @@ section h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.04em}
 <a href="mailto:nickhan0228@gmail.com"><b>↗</b><small>Email</small><span id="email">nickhan0228@gmail.com</span></a>
 <button id="copyEmail" aria-live="polite"></button></div></section>
 <section id="takes"><h2></h2><div></div></section>
-<section id="recs"><h2></h2><div><a href="https://www.techtwitter.com/">Tech Twitter ↗<small></small></a><a href="https://learn.chatgpt.com/docs/changelog">ChatGPT &amp; Codex ↗<small></small></a></div></section>
 <footer>© Nick Han<a href="#top">Nick Han ↑</a></footer>
 <script>
 const texts=[
-['作品','随笔','关于我','联系','我用 AI 和代码解决项目管理里的琐事，也用中、英、韩三种语言记录实践。','看看作品 ↓','联系我 ↘','一份给实践者的 AI 晨刊。选一条产品更新，试一个具体任务，再想想怎样验证它是否有用。','阅读晨刊 ↗','一人公司变现知识库','从 X 上独立开发者的经历里，拆解产品怎么定价、第一批客户从哪里来。','打开知识库 ↗','当两张报表差了一条记录','我会先问，两张表是在什么时候、从哪个入口取的数？有一次，两个入口各自算对了，版本却不同。现在我习惯把数据版本和更新时间放在总数旁边。','我怎样试一个新工具','我会挑一件上周刚做过的事，把上次的结果留作对照。试完后，把修正错误的时间也算进去。下次遇到同样的任务，我还愿意用它吗？','从供应链到软件开发','我的工作横跨供应链、项目管理和软件开发。我喜欢跟实际使用工具的人一起梳理流程，找出反复发生的麻烦，再做一个可以当场试用的小工具。'],
-['Projects','Notes','About','Socials','I build small AI tools for project teams and write about what I learn in Chinese, English and Korean.','Explore projects ↓','Find me ↘','A Chinese-language AI briefing that turns a product update into a practical experiment with a clear way to check the result.','Read the brief ↗','Solo business playbook','A collection in Chinese exploring how independent builders on X price their products and find their first customers.','Open the playbook ↗','When two reports differ by one row','I start with two questions. Where did each report get its data, and when? Once, both calculations were correct but the versions differed. Now I put the source version and time next to the total.','How I test a new tool','I take a task I finished last week and keep the original result for comparison. I count the time spent correcting mistakes, too. Would I reach for this tool again next week?','From supply chains to software','I work across supply chain operations, project management and software development. I like sitting down with the people doing the work, finding a recurring frustration and building something small they can try right away.'],
-['프로젝트','글','소개','연락처','AI와 코드로 프로젝트 팀의 반복 업무를 줄입니다. 경험을 한국어, 중국어, 영어로 나눕니다.','프로젝트 보기 ↓','연락처 ↘','AI 제품 소식을 실제 업무에 적용해 보고 결과를 확인하는 방법까지 담은 중국어 아침 브리핑입니다.','브리핑 읽기 ↗','1인 기업 실전 노트','X에서 활동하는 독립 개발자들이 가격을 정하고 첫 고객을 만난 과정을 중국어로 정리했습니다.','노트 읽기 ↗','두 보고서가 한 건 차이 날 때','먼저 어디서 언제 데이터를 가져왔는지 확인합니다. 계산은 둘 다 맞았지만 데이터 버전이 다른 적이 있었습니다. 그 후로 합계 옆에 버전과 갱신 시간을 적습니다.','새 도구를 시험하는 방법','지난주에 끝낸 일을 다시 해 보고 원래 결과와 비교합니다. 오류를 고치는 시간도 포함합니다. 다음 주에도 이 도구를 쓸지 스스로에게 물어봅니다.','공급망에서 소프트웨어까지','공급망 운영과 프로젝트 관리, 소프트웨어 개발을 함께 경험했습니다. 실무자와 함께 반복되는 불편을 찾아 바로 써 볼 수 있는 작은 도구를 만드는 일을 좋아합니다.']];
+['作品','随笔','关于我','联系','我用 AI 和代码解决项目管理里的琐事，也用中、英、韩三种语言记录实践。','看看作品 ↓','联系我 ↘','一份给实践者的 AI 晨刊。选一条产品更新，试一个具体任务，再想想怎样验证它是否有用。','阅读晨刊 ↗','一人公司变现知识库','从 X 上独立开发者的经历里，拆解产品怎么定价、第一批客户从哪里来。','打开知识库 ↗','当两张报表差了一条记录','我会先问，两张表是在什么时候、从哪个入口取的数？有一次，两个入口各自算对了，版本却不同。现在我习惯把数据版本和更新时间放在总数旁边。','我怎样试一个新工具','我会挑一件上周刚做过的事，把上次的结果留作对照。试完后，把修正错误的时间也算进去。下次遇到同样的任务，我还愿意用它吗？'],
+['Projects','Notes','About','Socials','I build small AI tools for project teams and write about what I learn in Chinese, English and Korean.','Explore projects ↓','Find me ↘','A Chinese-language AI briefing that turns a product update into a practical experiment with a clear way to check the result.','Read the brief ↗','Solo business playbook','A collection in Chinese exploring how independent builders on X price their products and find their first customers.','Open the playbook ↗','When two reports differ by one row','I start with two questions. Where did each report get its data, and when? Once, both calculations were correct but the versions differed. Now I put the source version and time next to the total.','How I test a new tool','I take a task I finished last week and keep the original result for comparison. I count the time spent correcting mistakes, too. Would I reach for this tool again next week?'],
+['프로젝트','글','소개','연락처','AI와 코드로 프로젝트 팀의 반복 업무를 줄입니다. 경험을 한국어, 중국어, 영어로 나눕니다.','프로젝트 보기 ↓','연락처 ↘','AI 제품 소식을 실제 업무에 적용해 보고 결과를 확인하는 방법까지 담은 중국어 아침 브리핑입니다.','브리핑 읽기 ↗','1인 기업 실전 노트','X에서 활동하는 독립 개발자들이 가격을 정하고 첫 고객을 만난 과정을 중국어로 정리했습니다.','노트 읽기 ↗','두 보고서가 한 건 차이 날 때','먼저 어디서 언제 데이터를 가져왔는지 확인합니다. 계산은 둘 다 맞았지만 데이터 버전이 다른 적이 있었습니다. 그 후로 합계 옆에 버전과 갱신 시간을 적습니다.','새 도구를 시험하는 방법','지난주에 끝낸 일을 다시 해 보고 원래 결과와 비교합니다. 오류를 고치는 시간도 포함합니다. 다음 주에도 이 도구를 쓸지 스스로에게 물어봅니다.']];
 const langs=['zh-CN','en','ko'];
 const copyEmail=document.querySelector('#copyEmail');
 function language(i){
@@ -68,28 +65,27 @@ function language(i){
  };
  const t=texts[i];document.documentElement.lang=langs[i];
  document.querySelectorAll('.languages button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
- const labels=[['社交','观点','作品','随笔','经历','推荐'],['socials','takes','projects','writings','journey','recs'],['소셜','생각','프로젝트','글','여정','추천']][i];
+ const labels=[['社交','观点','作品','随笔'],['socials','takes','projects','writings'],['소셜','생각','프로젝트','글']][i];
  document.querySelectorAll('nav a').forEach((a,j)=>{
   a.textContent=labels[j];
   document.querySelector(a.hash+' h2').textContent=labels[j];
  });
  document.querySelector('.close').ariaLabel=['返回首页','Back to home','홈으로'][i];
  const lines=[
- ['自动化的价值，要把人工纠错的时间算进去。','一张好报表，应该让读者能追到每个数字的出处。','发现独立开发者的新产品和长文。','核对新功能、版本号和适用范围。'],
- ['When measuring automation, count the time spent fixing errors.','A good report lets readers trace every number to its source.','Discover products and essays by independent builders.','Check release dates, versions and availability.'],
- ['자동화로 절약한 시간을 계산할 때는 오류를 고치는 시간도 포함해야 합니다.','좋은 보고서는 모든 숫자의 출처를 확인할 수 있습니다.','독립 개발자의 제품과 글을 찾아보세요.','새 기능과 버전, 지원 범위를 확인하세요.']
+ ['自动化的价值，要把人工纠错的时间算进去。','一张好报表，应该让读者能追到每个数字的出处。'],
+ ['When measuring automation, count the time spent fixing errors.','A good report lets readers trace every number to its source.'],
+ ['자동화로 절약한 시간을 계산할 때는 오류를 고치는 시간도 포함해야 합니다.','좋은 보고서는 모든 숫자의 출처를 확인할 수 있습니다.']
  ][i];
- document.querySelector('#takes div').replaceChildren(...lines.slice(0,2).map(line=>{
+ document.querySelector('#takes div').replaceChildren(...lines.map(line=>{
   const p=document.createElement('p');p.textContent=line;return p;
  }));
- document.querySelectorAll('#recs small').forEach((n,j)=>n.textContent=lines[j+2]);
- document.querySelectorAll('.intro,.links a,article p,article a,article+article h3,summary,details p,#journey h3,#journey p').forEach((n,j)=>n.textContent=t[j+4]);
+ document.querySelectorAll('.intro,.links a,article p,article a,article+article h3,summary,details p').forEach((n,j)=>n.textContent=t[j+4]);
 }
 document.querySelectorAll('.languages button').forEach((b,i)=>b.onclick=()=>{language(i);try{localStorage.nickLang=i}catch{}});
 let i=0;try{i=Number(localStorage.nickLang)||0}catch{}language(texts[i]?i:0);
 function showPage(){
  const hash=location.hash;
- const id=hash==='#notes'?'writings':hash==='#about'?'journey':hash.slice(1);
+ const id=hash==='#notes'?'writings':hash.slice(1);
  const active=[...document.querySelectorAll('section')].find(s=>s.id===id);
  document.querySelectorAll('section').forEach(s=>s.hidden=s!==active);
  document.querySelector('main').hidden=!!active;
