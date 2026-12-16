@@ -9,8 +9,22 @@
 #socials a:first-child{border:0;padding-top:0}
 #socials small{margin-bottom:5px}
 #copyEmail{font-size:15px;border:1px solid;border-radius:24px;padding:7px 16px}
+[hidden]{display:none!important}
+.logo{letter-spacing:-1.6px;font-size:27px}
+nav{gap:4px;font:bold 18px Georgia,serif}
+nav a{padding:10px 13px;border-radius:50px}
+nav a[aria-current],.close{background:#172e56;color:#fbf8ef}
+.close{border-radius:50%;width:38px;text-align:center;font:26px/38px Georgia}
+.close:hover,nav a:hover{background:#f47245;color:#172e56}
+header{border-bottom:2px solid}
+section{border:0;padding:75px 0;min-height:65vh}
+section h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.04em}
+#takes p,#recs a{display:block;padding:20px 0;border-bottom:1px solid #172e5638;margin:0;font-size:20px}
+#recs small{display:block;font-size:16px;color:#425273}
+@media(max-width:1050px){nav{order:5;width:100%;justify-content:center}header{gap:6px}.languages{margin-left:auto}}
+@media(max-width:620px){nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:16px}nav a{padding:10px 2px}.languages button{padding:5px 3px}.languages{gap:2px;font-size:14px}.logo{font-size:22px}section{padding:30px 0 45px}}
 </style>
-<header id="top"><a class="logo" href="#top">NH<span>.</span></a><nav><a href="#projects"></a><a href="#notes"></a><a href="#about"></a><a href="#socials"></a></nav><div class="languages"><button>中文</button><button>EN</button><button>한국어</button></div></header>
+<header id="top"><a class="logo" href="#top">Nick Han<span>.</span></a><nav><a href="#socials">socials</a><a href="#takes">takes</a><a href="#projects">projects</a><a href="#writings">writings</a><a href="#journey">journey</a><a href="#recs">recs</a></nav><div class="languages"><button>中文</button><button>EN</button><button>한국어</button></div><a class="close" href="#top" hidden>×</a></header>
 <main><div><div class="note">Hello, I’m</div><h1>Nick Han</h1><p class="intro"></p><div class="links"><a class="cta" href="#projects"></a><a href="#socials"></a></div></div>
 <svg viewBox="0 0 560 415" aria-hidden="true" fill="none" stroke="#172e56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 <defs><pattern id="h" width="6" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L6 0" stroke-width="1"/></pattern><pattern id="w" width="39" height="10" patternUnits="userSpaceOnUse"><path d="M2 5h21m8 0h4" stroke-width="1.2"/></pattern></defs>
@@ -23,14 +37,16 @@
 <g transform="translate(196 104) rotate(4)"><path d="M-16 -7l34 12M-8 0l-8 24 24 12v14M-2 0l-7 21 23 10v19" stroke-width="4"/><rect x="-40" y="49" width="103" height="82" rx="20" fill="#fbf8ef" stroke-width="3"/><path d="M-40 103H63v9q0 19-21 19h-61q-21 0-21-19Z" fill="#ed6337"/><path fill="#172e56" d="M-31 94V69q0-10 9-10h9v35Zm26 0V59h25v35Zm33 0V59h14q12 0 12 11v24Z"/><path stroke="white" d="M1 76l10-10m25 12 10-10m-8 15 11-11"/><path d="M-30 114h30m33 0h19"/></g>
 </svg></main>
 <section id="projects"><h2></h2><div><article><h3>Fieldnotes</h3><p></p><a href="https://nick-lulu.github.io/x-solopreneur-playbook/daily/"></a></article><article><h3></h3><p></p><a href="https://nick-lulu.github.io/x-solopreneur-playbook/"></a></article></div></section>
-<section id="notes"><h2></h2><div><details><summary></summary><p></p></details><details><summary></summary><p></p></details></div></section>
-<section id="about"><h2></h2><div><h3></h3><p></p></div></section>
+<section id="writings"><h2></h2><div><details><summary></summary><p></p></details><details><summary></summary><p></p></details></div></section>
+<section id="journey"><h2></h2><div><h3></h3><p></p></div></section>
 <section id="socials"><h2></h2><div><a href="https://x.com/nickhan1984"><b>↗</b><small>X</small>@nickhan1984</a>
 <a href="https://www.linkedin.com/in/nick-han-91383522/"><b>↗</b><small>LinkedIn</small>Nick Han</a>
 <a href="https://www.xiaohongshu.com/user/profile/5586dbf4c2bdeb0a8c2b7387"><b>↗</b><small>小红书 · Xiaohongshu</small>5586dbf4c2bdeb0a8c2b7387</a>
 <a href="https://github.com/nick-lulu"><b>↗</b><small>GitHub</small>@nick-lulu</a>
 <a href="mailto:nickhan0228@gmail.com"><b>↗</b><small>Email</small><span id="email">nickhan0228@gmail.com</span></a>
 <button id="copyEmail" aria-live="polite"></button></div></section>
+<section id="takes"><h2></h2><div></div></section>
+<section id="recs"><h2></h2><div><a href="https://www.techtwitter.com/">Tech Twitter ↗<small></small></a><a href="https://learn.chatgpt.com/docs/changelog">ChatGPT &amp; Codex ↗<small></small></a></div></section>
 <footer>© Nick Han<a href="#top">Nick Han ↑</a></footer>
 <script>
 const texts=[
@@ -52,9 +68,43 @@ function language(i){
  };
  const t=texts[i];document.documentElement.lang=langs[i];
  document.querySelectorAll('.languages button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
- for(const selector of ['nav a','h2'])document.querySelectorAll(selector).forEach((n,j)=>n.textContent=t[j]);
- document.querySelectorAll('.intro,.links a,article p,article a,article+article h3,summary,details p,#about h3,#about p').forEach((n,j)=>n.textContent=t[j+4]);
+ const labels=[['社交','观点','作品','随笔','经历','推荐'],['socials','takes','projects','writings','journey','recs'],['소셜','생각','프로젝트','글','여정','추천']][i];
+ document.querySelectorAll('nav a').forEach((a,j)=>{
+  a.textContent=labels[j];
+  document.querySelector(a.hash+' h2').textContent=labels[j];
+ });
+ document.querySelector('.close').ariaLabel=['返回首页','Back to home','홈으로'][i];
+ const lines=[
+ ['自动化的价值，要把人工纠错的时间算进去。','一张好报表，应该让读者能追到每个数字的出处。','发现独立开发者的新产品和长文。','核对新功能、版本号和适用范围。'],
+ ['When measuring automation, count the time spent fixing errors.','A good report lets readers trace every number to its source.','Discover products and essays by independent builders.','Check release dates, versions and availability.'],
+ ['자동화로 절약한 시간을 계산할 때는 오류를 고치는 시간도 포함해야 합니다.','좋은 보고서는 모든 숫자의 출처를 확인할 수 있습니다.','독립 개발자의 제품과 글을 찾아보세요.','새 기능과 버전, 지원 범위를 확인하세요.']
+ ][i];
+ document.querySelector('#takes div').replaceChildren(...lines.slice(0,2).map(line=>{
+  const p=document.createElement('p');p.textContent=line;return p;
+ }));
+ document.querySelectorAll('#recs small').forEach((n,j)=>n.textContent=lines[j+2]);
+ document.querySelectorAll('.intro,.links a,article p,article a,article+article h3,summary,details p,#journey h3,#journey p').forEach((n,j)=>n.textContent=t[j+4]);
 }
 document.querySelectorAll('.languages button').forEach((b,i)=>b.onclick=()=>{language(i);try{localStorage.nickLang=i}catch{}});
 let i=0;try{i=Number(localStorage.nickLang)||0}catch{}language(texts[i]?i:0);
+function showPage(){
+ const hash=location.hash;
+ const id=hash==='#notes'?'writings':hash==='#about'?'journey':hash.slice(1);
+ const active=[...document.querySelectorAll('section')].find(s=>s.id===id);
+ document.querySelectorAll('section').forEach(s=>s.hidden=s!==active);
+ document.querySelector('main').hidden=!!active;
+ document.querySelector('.close').hidden=!active;
+ document.querySelectorAll('nav a').forEach(a=>{
+  if(a.hash==='#'+id)a.setAttribute('aria-current','page');
+  else a.removeAttribute('aria-current');
+ });
+ window.scrollTo(0,0);
+}
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',e=>{
+ if(a.hash===location.hash){e.preventDefault();window.scrollTo(0,0)}
+}));
+window.addEventListener('hashchange',showPage);
+window.addEventListener('load',showPage);
+window.addEventListener('keydown',e=>{if(e.key==='Escape')location.hash='top'});
+showPage();
 </script></html>
