@@ -5,6 +5,10 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;width:min(1120px,90%);color:#172e56;background:#fbf8ef;font:17px/1.72 system-ui,sans-serif}header,nav,.languages,.links,footer{display:flex;align-items:center;gap:22px;flex-wrap:wrap}header,footer{justify-content:space-between;border-bottom:1px solid;padding:22px 0}a,button{color:inherit;text-decoration:none;transition:color .2s}button{font:inherit;background:none;border:0;cursor:pointer;padding:6px}button:hover,a:hover,button[aria-pressed=true]{color:#bd4522}.languages{gap:5px;font-size:15px}.logo{font:bold italic 32px Georgia;letter-spacing:-3px}.logo span{color:#e55b31}nav{font-size:16px}main{display:grid;grid-template-columns:48% 52%;align-items:center;padding:58px 0 44px}svg{width:100%;height:auto}h1,h2,h3,p{margin:0}h1{font:normal clamp(75px,9vw,132px)/1.18 Georgia;letter-spacing:-.076em;margin-left:-.04em}h2{font:normal 38px/1.4 Georgia,serif}h3{font-size:22px;font-weight:550}p{max-width:48ch;color:#425273;margin-top:12px}.intro{font-size:20px;max-width:25em}.links{margin-top:30px}.cta{background:#172e56;color:white;border-radius:30px;padding:11px 24px}.cta:hover{background:#c44a26;color:white}.note{font:italic 24px Georgia;color:#af4220}section{border-top:1px solid;padding:38px 0 48px;display:grid;grid-template-columns:30% 70%}article+article,details+details{margin-top:25px;padding-top:25px;border-top:1px solid #172e5638}article a{display:inline-block;margin-top:12px;text-decoration:underline;text-underline-offset:5px}summary{cursor:pointer;list-style:none;font-size:21px}summary:after{content:'＋';float:right}details[open] summary:after{content:'−'}footer{border-top:1px solid;border-bottom:0;font-size:14px}#socials a{display:block;font:28px Georgia;padding:9px 0;overflow-wrap:anywhere}#socials small{font:16px system-ui;display:block;color:#586988}#socials b{float:right}#socials:target h2{color:#bd4522}
 @media(max-width:790px){main,section{display:block}main{padding:35px 0 0}svg{display:block;max-width:440px;margin:0 auto}h2{margin-bottom:20px;font-size:30px}header{gap:8px;padding:12px 0}nav{order:3;width:100%;justify-content:space-between;gap:5px;font-size:15px}.intro{font-size:18px}section{padding:26px 0 35px}summary{font-size:18px}.links{gap:15px;font-size:16px}h1{font-size:clamp(59px,17vw,96px)}}
+#socials a{font-size:clamp(19px,3vw,28px);padding:15px 0;border-top:1px solid #172e5638}
+#socials a:first-child{border:0;padding-top:0}
+#socials small{margin-bottom:5px}
+#copyEmail{font-size:15px;border:1px solid;border-radius:24px;padding:7px 16px}
 </style>
 <header id="top"><a class="logo" href="#top">NH<span>.</span></a><nav><a href="#projects"></a><a href="#notes"></a><a href="#about"></a><a href="#socials"></a></nav><div class="languages"><button>中文</button><button>EN</button><button>한국어</button></div></header>
 <main><div><div class="note">Hello, I’m</div><h1>Nick Han</h1><p class="intro"></p><div class="links"><a class="cta" href="#projects"></a><a href="#socials"></a></div></div>
@@ -21,7 +25,12 @@
 <section id="projects"><h2></h2><div><article><h3>Fieldnotes</h3><p></p><a href="https://nick-lulu.github.io/x-solopreneur-playbook/daily/"></a></article><article><h3></h3><p></p><a href="https://nick-lulu.github.io/x-solopreneur-playbook/"></a></article></div></section>
 <section id="notes"><h2></h2><div><details><summary></summary><p></p></details><details><summary></summary><p></p></details></div></section>
 <section id="about"><h2></h2><div><h3></h3><p></p></div></section>
-<section id="socials"><h2></h2><div><a href="https://github.com/nick-lulu"><b>↗</b><small>GitHub</small>@nick-lulu</a></div></section>
+<section id="socials"><h2></h2><div><a href="https://x.com/nickhan1984"><b>↗</b><small>X</small>@nickhan1984</a>
+<a href="https://www.linkedin.com/in/nick-han-91383522/"><b>↗</b><small>LinkedIn</small>Nick Han</a>
+<a href="https://www.xiaohongshu.com/user/profile/5586dbf4c2bdeb0a8c2b7387"><b>↗</b><small>小红书 · Xiaohongshu</small>5586dbf4c2bdeb0a8c2b7387</a>
+<a href="https://github.com/nick-lulu"><b>↗</b><small>GitHub</small>@nick-lulu</a>
+<a href="mailto:nickhan0228@gmail.com"><b>↗</b><small>Email</small><span id="email">nickhan0228@gmail.com</span></a>
+<button id="copyEmail" aria-live="polite"></button></div></section>
 <footer>© Nick Han<a href="#top">Nick Han ↑</a></footer>
 <script>
 const texts=[
@@ -29,12 +38,23 @@ const texts=[
 ['Projects','Notes','About','Socials','I build small AI tools for project teams and write about what I learn in Chinese, English and Korean.','Explore projects ↓','Find me ↘','A Chinese-language AI briefing that turns a product update into a practical experiment with a clear way to check the result.','Read the brief ↗','Solo business playbook','A collection in Chinese exploring how independent builders on X price their products and find their first customers.','Open the playbook ↗','When two reports differ by one row','I start with two questions. Where did each report get its data, and when? Once, both calculations were correct but the versions differed. Now I put the source version and time next to the total.','How I test a new tool','I take a task I finished last week and keep the original result for comparison. I count the time spent correcting mistakes, too. Would I reach for this tool again next week?','From supply chains to software','I work across supply chain operations, project management and software development. I like sitting down with the people doing the work, finding a recurring frustration and building something small they can try right away.'],
 ['프로젝트','글','소개','연락처','AI와 코드로 프로젝트 팀의 반복 업무를 줄입니다. 경험을 한국어, 중국어, 영어로 나눕니다.','프로젝트 보기 ↓','연락처 ↘','AI 제품 소식을 실제 업무에 적용해 보고 결과를 확인하는 방법까지 담은 중국어 아침 브리핑입니다.','브리핑 읽기 ↗','1인 기업 실전 노트','X에서 활동하는 독립 개발자들이 가격을 정하고 첫 고객을 만난 과정을 중국어로 정리했습니다.','노트 읽기 ↗','두 보고서가 한 건 차이 날 때','먼저 어디서 언제 데이터를 가져왔는지 확인합니다. 계산은 둘 다 맞았지만 데이터 버전이 다른 적이 있었습니다. 그 후로 합계 옆에 버전과 갱신 시간을 적습니다.','새 도구를 시험하는 방법','지난주에 끝낸 일을 다시 해 보고 원래 결과와 비교합니다. 오류를 고치는 시간도 포함합니다. 다음 주에도 이 도구를 쓸지 스스로에게 물어봅니다.','공급망에서 소프트웨어까지','공급망 운영과 프로젝트 관리, 소프트웨어 개발을 함께 경험했습니다. 실무자와 함께 반복되는 불편을 찾아 바로 써 볼 수 있는 작은 도구를 만드는 일을 좋아합니다.']];
 const langs=['zh-CN','en','ko'];
+const copyEmail=document.querySelector('#copyEmail');
 function language(i){
+ const label=['复制邮箱','Copy email','이메일 복사'][i];
+ copyEmail.textContent=label;
+ copyEmail.onclick=async()=>{
+  const email=document.querySelector('#email').textContent;
+  try{
+   await navigator.clipboard.writeText(email);
+   copyEmail.textContent=['已复制','Copied','복사 완료'][i];
+   setTimeout(()=>{if(document.documentElement.lang===langs[i])copyEmail.textContent=label},1800);
+  }catch{window.prompt(label,email)}
+ };
  const t=texts[i];document.documentElement.lang=langs[i];
- document.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ document.querySelectorAll('.languages button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
  for(const selector of ['nav a','h2'])document.querySelectorAll(selector).forEach((n,j)=>n.textContent=t[j]);
  document.querySelectorAll('.intro,.links a,article p,article a,article+article h3,summary,details p,#about h3,#about p').forEach((n,j)=>n.textContent=t[j+4]);
 }
-document.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{language(i);try{localStorage.nickLang=i}catch{}});
+document.querySelectorAll('.languages button').forEach((b,i)=>b.onclick=()=>{language(i);try{localStorage.nickLang=i}catch{}});
 let i=0;try{i=Number(localStorage.nickLang)||0}catch{}language(texts[i]?i:0);
 </script></html>
