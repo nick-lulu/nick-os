@@ -35,7 +35,7 @@ section h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.04em}
 <path d="M49 321h480l-60 35H100z" fill="url(#w)" stroke="none"/><path d="M122 367h90m40 0h104m13-6h59m-240 16h154M63 48Q300 148 546 193M63 54Q300 154 546 199"/>
 <g transform="translate(196 104) rotate(4)"><path d="M-16 -7l34 12M-8 0l-8 24 24 12v14M-2 0l-7 21 23 10v19" stroke-width="4"/><rect x="-40" y="49" width="103" height="82" rx="20" fill="#fbf8ef" stroke-width="3"/><path d="M-40 103H63v9q0 19-21 19h-61q-21 0-21-19Z" fill="#ed6337"/><path fill="#172e56" d="M-31 94V69q0-10 9-10h9v35Zm26 0V59h25v35Zm33 0V59h14q12 0 12 11v24Z"/><path stroke="white" d="M1 76l10-10m25 12 10-10m-8 15 11-11"/><path d="M-30 114h30m33 0h19"/></g>
 </svg></main>
-<section id="projects"><h2></h2><div><article><h3>Fieldnotes</h3><p></p><a href="https://nick-lulu.github.io/x-solopreneur-playbook/daily/"></a></article><article><h3></h3><p></p><a href="https://nick-lulu.github.io/x-solopreneur-playbook/"></a></article></div></section>
+<section id="projects"><h2></h2><div></div></section>
 <section id="writings"><h2></h2><div><details><summary></summary><p></p></details><details><summary></summary><p></p></details></div></section>
 <section id="socials"><h2></h2><div><a href="https://x.com/nickhan1984"><b>↗</b><small>X</small>@nickhan1984</a>
 <a href="https://www.linkedin.com/in/nick-han-91383522/"><b>↗</b><small>LinkedIn</small>Nick Han</a>
@@ -45,11 +45,49 @@ section h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.04em}
 <button id="copyEmail" aria-live="polite"></button></div></section>
 <section id="takes"><h2></h2><div></div></section>
 <footer>© Nick Han<a href="#top">Nick Han ↑</a></footer>
+<script src="../portfolio.js"></script>
 <script>
 const texts=[
-['作品','随笔','关于我','联系','我用 AI 和代码解决项目管理里的琐事，也用中、英、韩三种语言记录实践。','看看作品 ↓','联系我 ↘','一份给实践者的 AI 晨刊。选一条产品更新，试一个具体任务，再想想怎样验证它是否有用。','阅读晨刊 ↗','一人公司变现知识库','从 X 上独立开发者的经历里，拆解产品怎么定价、第一批客户从哪里来。','打开知识库 ↗','当两张报表差了一条记录','我会先问，两张表是在什么时候、从哪个入口取的数？有一次，两个入口各自算对了，版本却不同。现在我习惯把数据版本和更新时间放在总数旁边。','我怎样试一个新工具','我会挑一件上周刚做过的事，把上次的结果留作对照。试完后，把修正错误的时间也算进去。下次遇到同样的任务，我还愿意用它吗？'],
-['Projects','Notes','About','Socials','I build small AI tools for project teams and write about what I learn in Chinese, English and Korean.','Explore projects ↓','Find me ↘','A Chinese-language AI briefing that turns a product update into a practical experiment with a clear way to check the result.','Read the brief ↗','Solo business playbook','A collection in Chinese exploring how independent builders on X price their products and find their first customers.','Open the playbook ↗','When two reports differ by one row','I start with two questions. Where did each report get its data, and when? Once, both calculations were correct but the versions differed. Now I put the source version and time next to the total.','How I test a new tool','I take a task I finished last week and keep the original result for comparison. I count the time spent correcting mistakes, too. Would I reach for this tool again next week?'],
-['프로젝트','글','소개','연락처','AI와 코드로 프로젝트 팀의 반복 업무를 줄입니다. 경험을 한국어, 중국어, 영어로 나눕니다.','프로젝트 보기 ↓','연락처 ↘','AI 제품 소식을 실제 업무에 적용해 보고 결과를 확인하는 방법까지 담은 중국어 아침 브리핑입니다.','브리핑 읽기 ↗','1인 기업 실전 노트','X에서 활동하는 독립 개발자들이 가격을 정하고 첫 고객을 만난 과정을 중국어로 정리했습니다.','노트 읽기 ↗','두 보고서가 한 건 차이 날 때','먼저 어디서 언제 데이터를 가져왔는지 확인합니다. 계산은 둘 다 맞았지만 데이터 버전이 다른 적이 있었습니다. 그 후로 합계 옆에 버전과 갱신 시간을 적습니다.','새 도구를 시험하는 방법','지난주에 끝낸 일을 다시 해 보고 원래 결과와 비교합니다. 오류를 고치는 시간도 포함합니다. 다음 주에도 이 도구를 쓸지 스스로에게 물어봅니다.']];
+  [
+    "作品",
+    "随笔",
+    "关于我",
+    "联系",
+    "我用 AI 和代码解决项目管理里的琐事，也用中、英、韩三种语言记录实践。",
+    "看看作品 ↓",
+    "联系我 ↘",
+    "当两张报表差了一条记录",
+    "我会先问，两张表是在什么时候、从哪个入口取的数？有一次，两个入口各自算对了，版本却不同。现在我习惯把数据版本和更新时间放在总数旁边。",
+    "我怎样试一个新工具",
+    "我会挑一件上周刚做过的事，把上次的结果留作对照。试完后，把修正错误的时间也算进去。下次遇到同样的任务，我还愿意用它吗？"
+  ],
+  [
+    "Projects",
+    "Notes",
+    "About",
+    "Socials",
+    "I build small AI tools for project teams and write about what I learn in Chinese, English and Korean.",
+    "Explore projects ↓",
+    "Find me ↘",
+    "When two reports differ by one row",
+    "I start with two questions. Where did each report get its data, and when? Once, both calculations were correct but the versions differed. Now I put the source version and time next to the total.",
+    "How I test a new tool",
+    "I take a task I finished last week and keep the original result for comparison. I count the time spent correcting mistakes, too. Would I reach for this tool again next week?"
+  ],
+  [
+    "프로젝트",
+    "글",
+    "소개",
+    "연락처",
+    "AI와 코드로 프로젝트 팀의 반복 업무를 줄입니다. 경험을 한국어, 중국어, 영어로 나눕니다.",
+    "프로젝트 보기 ↓",
+    "연락처 ↘",
+    "두 보고서가 한 건 차이 날 때",
+    "먼저 어디서 언제 데이터를 가져왔는지 확인합니다. 계산은 둘 다 맞았지만 데이터 버전이 다른 적이 있었습니다. 그 후로 합계 옆에 버전과 갱신 시간을 적습니다.",
+    "새 도구를 시험하는 방법",
+    "지난주에 끝낸 일을 다시 해 보고 원래 결과와 비교합니다. 오류를 고치는 시간도 포함합니다. 다음 주에도 이 도구를 쓸지 스스로에게 물어봅니다."
+  ]
+];
 const langs=['zh-CN','en','ko'];
 const copyEmail=document.querySelector('#copyEmail');
 function language(i){
@@ -63,6 +101,7 @@ function language(i){
    setTimeout(()=>{if(document.documentElement.lang===langs[i])copyEmail.textContent=label},1800);
   }catch{window.prompt(label,email)}
  };
+ renderProjects(i);
  const t=texts[i];document.documentElement.lang=langs[i];
  document.querySelectorAll('.languages button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
  const labels=[['社交','观点','作品','随笔'],['socials','takes','projects','writings'],['소셜','생각','프로젝트','글']][i];
@@ -79,7 +118,7 @@ function language(i){
  document.querySelector('#takes div').replaceChildren(...lines.map(line=>{
   const p=document.createElement('p');p.textContent=line;return p;
  }));
- document.querySelectorAll('.intro,.links a,article p,article a,article+article h3,summary,details p').forEach((n,j)=>n.textContent=t[j+4]);
+ document.querySelectorAll('.intro,.links a,summary,details p').forEach((n,j)=>n.textContent=t[j+4]);
 }
 document.querySelectorAll('.languages button').forEach((b,i)=>b.onclick=()=>{language(i);try{localStorage.nickLang=i}catch{}});
 let i=0;try{i=Number(localStorage.nickLang)||0}catch{}language(texts[i]?i:0);
