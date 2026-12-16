@@ -24,8 +24,22 @@ section h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.04em}
 #takes p{display:block;padding:20px 0;border-bottom:1px solid #243f3238;margin:0;font-size:20px}
 @media(max-width:1050px){nav{order:5;width:100%;justify-content:center}header{gap:6px}.languages{margin-left:auto}}
 @media(max-width:620px){nav{display:grid;grid-template-columns:repeat(2,1fr);text-align:center;font-size:16px}nav a{padding:10px 2px}.languages button{padding:5px 3px}.languages{gap:2px;font-size:14px}.logo{font-size:22px}section{padding:30px 0 45px}}
-.links{gap:14px}.links a:last-child,.download{text-decoration:underline;text-underline-offset:5px}.intro{letter-spacing:.07em}#writings p{white-space:pre-line;line-height:2.1}</style>
-<header id="top"><a class="logo" href="#top">Anna An<span>.</span></a><nav><a href="#socials">socials</a><a href="#takes">takes</a><a href="#projects">projects</a><a href="#writings">writings</a></nav><div class="languages"><button>中文</button><button>EN</button><button>한국어</button></div><a class="close" href="#top" hidden>×</a></header>
+.links{gap:14px}.links a:last-child,.download{text-decoration:underline;text-underline-offset:5px}.intro{letter-spacing:.07em}#writings p{white-space:pre-line;line-height:2.1}
+#journey{grid-template-columns:31% 1fr;gap:3%;padding:50px 0}
+#journey img{width:93%;margin:22px 0 0}
+#journey .company{color:#995016;font:italic 24px Georgia,serif}
+#journey h3{font:normal clamp(32px,4vw,52px)/1.2 Georgia,serif;letter-spacing:-.035em;margin:10px 0 15px}
+#journey p{max-width:100%;margin:0;line-height:1.85}
+#journey dl{margin:24px 0}
+#journey dl div{display:grid;grid-template-columns:24% 1fr;gap:3%;border-top:1px solid #243f3230;padding:16px 0}
+#journey dt{font-weight:650}
+#journey dd{margin:0;color:#405449}
+#journey aside{border-left:4px solid #f3b22b;background:#fff0cc;padding:16px 22px;border-radius:0 12px 12px 0}
+#journey aside small{display:block;color:#804418;margin-bottom:5px}
+@media(max-width:790px){#journey{padding:20px 0 36px}#journey .heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}#journey h2{margin:0}#journey img{width:112px;margin:0}#journey dl div{display:block}#journey dt{margin-bottom:6px}}
+@media(max-width:620px){nav{display:flex;justify-content:space-between;gap:0;font-size:clamp(13px,3.85vw,16px)}nav a{padding:10px 4px}}
+</style>
+<header id="top"><a class="logo" href="#top">Anna An<span>.</span></a><nav><a href="#socials">socials</a><a href="#takes">takes</a><a href="#projects">projects</a><a href="#writings">writings</a><a href="#journey">journey</a></nav><div class="languages"><button>中文</button><button>EN</button><button>한국어</button></div><a class="close" href="#top" hidden>×</a></header>
 <main><div><div class="note">Hello, I’m</div><h1>Anna An</h1><p class="intro"></p><div class="links"><a class="cta" href="#socials"></a><a href="mailto:anselmea@gmail.com">anselmea@gmail.com ↗</a></div></div>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" stroke="#54322a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true">
 <defs><pattern id="seeds" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#eeb554" stroke="none"/><circle cx="6" cy="6" r="1" fill="#f6cd7d" stroke="none"/></pattern></defs>
@@ -89,6 +103,20 @@ section h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.04em}
 <section id="socials"><h2></h2><div><a href="mailto:anselmea@gmail.com"><b>↗</b><small>Email</small><span id="email">anselmea@gmail.com</span></a>
 <button id="copyEmail" aria-live="polite"></button></div></section>
 <section id="takes"><h2></h2><div></div></section>
+<section id="journey">
+ <div class="heading"><h2></h2><img alt=""></div>
+ <div>
+  <div class="company" data-bio></div>
+  <h3>Billing Team Leader</h3>
+  <p data-bio></p>
+  <dl>
+   <div><dt data-bio></dt><dd data-bio></dd></div>
+   <div><dt data-bio></dt><dd data-bio></dd></div>
+   <div><dt data-bio></dt><dd data-bio></dd></div>
+  </dl>
+  <aside><small data-bio></small><span data-bio></span></aside>
+ </div>
+</section>
 <footer>© Anna An<a href="#top">Anna An ↑</a></footer>
 <script src="../portfolio.js"></script>
 <script>
@@ -116,6 +144,24 @@ const texts=[
   ]
 ];
 document.querySelector('.download').href=URL.createObjectURL(new Blob([document.querySelector('main svg').outerHTML],{type:'image/svg+xml'}));
+document.querySelector('#journey img').src=document.querySelector('.download').href;
+const biography=[
+ ['IBM 中国','Anna 在 IBM 中国担任账务团队负责人，带领团队为 IBM 韩国的客户提供账单服务。她的工作一头连着数字，一头连着人。',
+ '团队领导力','几件急事同时到来时，Anna 善于理清先后顺序，明确分工，让每个成员都知道自己负责什么，遇到难题可以找谁。',
+ '跨文化沟通','面对客户的账单疑问，她会先听清对方在意的细节，再把问题带回团队，用双方都能理解的语言说明原因和下一步。',
+ '细节与责任心','一笔费用对应哪项服务、属于哪个账期、金额为何变化，都是她重视的细节。把数字背后的来龙去脉讲清楚，客户才能放心。',
+ 'Nick 写给 Anna','你总能把复杂的事讲明白，也让身边的人多一份安心。今天，换我把一整朵阳光送给你。'],
+ ['IBM China','At IBM China, Anna led a team handling billing for IBM Korea’s clients. Her work brought together two things she does well — making sense of numbers and helping people understand each other.',
+ 'Team leadership','When several urgent requests arrive together, Anna sets priorities and makes sure everyone knows what they own and who can help.',
+ 'Cross-cultural communication','She listens for the specific concern behind a billing question, then helps the client and the team agree on what happened and what comes next.',
+ 'Attention to detail','Which service was billed? Which period did it cover? Why did the amount change? Anna cares about giving clients a clear answer to each question.',
+ 'From Nick to Anna','You make complicated things clear and help the people around you feel at ease. Today it’s my turn to send a little sunshine your way.'],
+ ['IBM 중국','Anna는 IBM 중국에서 빌링 팀장으로 일하며 한국 IBM 고객의 청구 업무를 이끌었습니다. 숫자를 꼼꼼히 살피고 사람 사이의 이해를 돕는 일에 강합니다.',
+ '팀 리더십','여러 요청이 한꺼번에 들어와도 우선순위를 정하고, 팀원들이 각자의 역할과 도움이 필요할 때 누구에게 물어볼지 알 수 있도록 합니다.',
+ '문화의 차이를 잇는 소통','청구서에 관해 고객이 궁금해하는 점을 먼저 듣고, 팀과 함께 원인을 확인한 뒤 다음 단계를 알기 쉽게 설명합니다.',
+ '꼼꼼함과 책임감','어떤 서비스에 대한 비용인지, 청구 기간은 언제인지, 금액이 왜 달라졌는지 세심하게 살펴 고객이 안심할 수 있도록 합니다.',
+ 'Nick이 Anna에게','복잡한 일도 차근차근 풀어 주고 곁에 있는 사람을 안심시키는 너에게, 오늘은 내가 햇살 한 아름을 선물할게.']
+];
 const langs=['zh-CN','en','ko'];
 const copyEmail=document.querySelector('#copyEmail');
 function language(i){
@@ -130,10 +176,11 @@ function language(i){
   }catch{window.prompt(label,email)}
  };
  document.querySelector('.download').textContent=['下载向日葵插画 ↓','Download sunflower ↓','해바라기 그림 다운로드 ↓'][i];
+ document.querySelectorAll('[data-bio]').forEach((node,index)=>node.textContent=biography[i][index]);
  renderProjects(i);
  const t=texts[i];document.documentElement.lang=langs[i];
  document.querySelectorAll('.languages button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
- const labels=[['社交','观点','作品','随笔'],['socials','takes','projects','writings'],['소셜','생각','프로젝트','글']][i];
+ const labels=[['社交','观点','作品','随笔','经历'],['socials','takes','projects','writings','journey'],['소셜','생각','프로젝트','글','경력']][i];
  document.querySelectorAll('nav a').forEach((a,j)=>{
   a.textContent=labels[j];
   document.querySelector(a.hash+' h2').textContent=labels[j];
